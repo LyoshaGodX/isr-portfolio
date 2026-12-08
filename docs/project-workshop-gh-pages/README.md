@@ -7,7 +7,7 @@
 **Дисциплина:** «Управление IT-проектами для корпоративного обучения»  
 **Дата:** 10.09.2026
 
-**Онлайн-версия:** [открыть дизайн-макет](https://lyoshagodx.github.io/project-workshop-gh-pages/)
+**Онлайн-версия:** [открыть дизайн-макет](https://lyoshagodx.github.io/isr-portfolio/project-workshop-gh-pages/)
 
 ## О проекте
 

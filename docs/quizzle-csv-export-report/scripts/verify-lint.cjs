@@ -1,7 +1,7 @@
 const path = require('node:path');
 const {createRequire} = require('node:module');
 
-const root = path.resolve(process.argv[2] || path.join(__dirname, '../../Quizzle'));
+const root = path.resolve(process.argv[2] || path.join(__dirname, '../../../../Quizzle'));
 const webui = path.join(root, 'webui');
 const requireWebui = createRequire(path.join(webui, 'package.json'));
 const {ESLint} = requireWebui('eslint');

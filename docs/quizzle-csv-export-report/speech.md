@@ -4,10 +4,10 @@
 **Автор:** Клементьев Алексей Александрович, группа 2ом_КЭО/25.  
 **Продолжительность:** около 5 минут, затем вопросы.  
 **Визуальная опора:** [одностраничный сайт](index.html).  
-**Публичный адрес:** [GitHub Pages](https://lyoshagodx.github.io/quizzle-csv-export-report/).  
+**Публичный адрес:** [GitHub Pages](https://lyoshagodx.github.io/isr-portfolio/quizzle-csv-export-report/).
 **Статус:** материалы подготовлены; само выступление не проводилось в рамках этой работы с Codex.
 
-Отчет и приложения размещены в [отдельном репозитории](https://github.com/LyoshaGodX/quizzle-csv-export-report). Код, issue и PR остаются в личном форке Quizzle. Для фиксации реального выступления подготовлен [незаполненный шаблон протокола](defense/protocol-template.md).
+Отчет и приложения размещены в [портфолио](https://github.com/LyoshaGodX/isr-portfolio/tree/main/docs/quizzle-csv-export-report). Код, issue и PR остаются в личном форке Quizzle. Для фиксации реального выступления подготовлен [незаполненный шаблон протокола](defense/protocol-template.md).
 
 ## Сценарий
 

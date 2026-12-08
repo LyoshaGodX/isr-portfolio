@@ -26,7 +26,7 @@
 | План этапов | [GitHub Projects](https://github.com/users/LyoshaGodX/projects/1) |
 | Ветка разработки | [feature/practice-results-csv](https://github.com/LyoshaGodX/Quizzle/tree/feature/practice-results-csv) |
 | Pull request | [PR #9](https://github.com/LyoshaGodX/Quizzle/pull/9) |
-| Страница результатов | [Одностраничный сайт](https://lyoshagodx.github.io/quizzle-csv-export-report/) |
+| Страница результатов | [Одностраничный сайт](https://lyoshagodx.github.io/isr-portfolio/quizzle-csv-export-report/) |
 | Сценарий выступления | [speech.md](speech.md) |
 | Пример CSV | [practice-results_SPEC_2026-10-05.csv](samples/practice-results_SPEC_2026-10-05.csv) |
 
@@ -505,12 +505,12 @@ Pop-Location
 ### 10.3. Проверка материалов отчёта
 
 ```powershell
-git clone https://github.com/LyoshaGodX/quizzle-csv-export-report.git
-cd quizzle-csv-export-report
+git clone https://github.com/LyoshaGodX/isr-portfolio.git
+cd isr-portfolio/docs/quizzle-csv-export-report
 
 node scripts/verify-artifacts.cjs
-node scripts/verify-downloads.cjs ../Quizzle
-node scripts/verify-lint.cjs ../Quizzle
+node scripts/verify-downloads.cjs ../../../Quizzle
+node scripts/verify-lint.cjs ../../../Quizzle
 node scripts/verify-published-site.cjs
 ```
 

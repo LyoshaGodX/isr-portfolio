@@ -1,6 +1,8 @@
 # Публикация отчетного комплекта
 
-Отчетный репозиторий: [LyoshaGodX/quizzle-csv-export-report](https://github.com/LyoshaGodX/quizzle-csv-export-report).
+**Текущая публикация:** [страница ИСР 4.1](https://lyoshagodx.github.io/isr-portfolio/quizzle-csv-export-report/). Ниже зафиксирована первоначальная публикация отчётного комплекта.
+
+Отчетный репозиторий: [исходный снимок в истории портфолио](https://github.com/LyoshaGodX/isr-portfolio/tree/22c0c2c68062fe496a66ff61834947df8b1e8ca5).
 
 Репозиторий создан 05.10.2026 в 19:47:17 по Москве через GitHub REST API из терминала. Это отдельный публичный репозиторий с основной веткой `main`, не второй форк приложения.
 
@@ -8,7 +10,7 @@
 
 Страница основных результатов: [index.html](index.html). Это подготовленный статический сайт, не подтверждение автоматического развертывания приложения Quizzle или публичного выступления.
 
-**Публичный сайт:** [lyoshagodx.github.io/quizzle-csv-export-report](https://lyoshagodx.github.io/quizzle-csv-export-report/).
+**Публичный сайт при первоначальной публикации:** `https://lyoshagodx.github.io/quizzle-csv-export-report/`.
 
 GitHub Pages настроен через REST API на ветку `main`, каталог `/`. API подтвердил статус `built`, HTTP-запрос страницы вернул 200. HTML, два используемых снимка и два CSV-файла дополнительно сопоставлены с локальными файлами: [report-pages-check.json](evidence/report-pages-check.json). Для HTML учтена нормализация CRLF в LF согласно правилам Git; снимки и CSV совпадают побайтово. Визуальная браузерная проверка страницы не заявляется.
 

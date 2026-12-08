@@ -4,7 +4,7 @@ const path = require('node:path');
 const {createHash} = require('node:crypto');
 const {createRequire} = require('node:module');
 
-const root = path.resolve(process.argv[2] || path.join(__dirname, '../../Quizzle'));
+const root = path.resolve(process.argv[2] || path.join(__dirname, '../../../../Quizzle'));
 const XLSX = createRequire(path.join(root, 'webui/package.json'))('xlsx');
 const report = path.resolve(__dirname, '..');
 const fixtures = JSON.parse(fs.readFileSync(path.join(report, 'fixtures/attempts.json'), 'utf8'));

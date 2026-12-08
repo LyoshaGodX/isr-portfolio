@@ -1,10 +1,12 @@
 # Отчёт по работе с Git и GitHub
 
+> Команды и имена репозиториев в отчёте фиксируют ход исходной работы. Для проверки Git-истории клонируйте [портфолио](https://github.com/LyoshaGodX/isr-portfolio) и откройте ветку `feature/git-operations`.
+
 **Дисциплина:** «Управление IT-проектами для корпоративного обучения»  
 **Студент:** Клементьев Алексей Александрович  
 **Группа:** 2ом_КЭО/25  
 **GitHub:** [LyoshaGodX](https://github.com/LyoshaGodX)  
-**Репозиторий:** [git-practice-report](https://github.com/LyoshaGodX/git-practice-report)
+**Репозиторий:** [ИСР 1.1 в портфолио](https://github.com/LyoshaGodX/isr-portfolio/tree/main/works/isr-1.1-git)
 
 ## Цель работы
 

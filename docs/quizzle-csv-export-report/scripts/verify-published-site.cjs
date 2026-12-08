@@ -4,7 +4,7 @@ const path = require('node:path');
 const {createHash} = require('node:crypto');
 
 const report = path.resolve(__dirname, '..');
-const base = new URL(process.argv[2] || 'https://lyoshagodx.github.io/quizzle-csv-export-report/');
+const base = new URL(process.argv[2] || 'https://lyoshagodx.github.io/isr-portfolio/quizzle-csv-export-report/');
 const hash = (bytes) => createHash('sha256').update(bytes).digest('hex');
 
 async function main() {
