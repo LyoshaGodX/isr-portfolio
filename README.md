@@ -1,8 +1,11 @@
 # Управление IT-проектами для корпоративного обучения
 
-Восемь ИСР и четыре ВСР Алексея Клементьева.
+*Клементьев Алексей Александрович* · группа *2ом_КЭО/25*
+Дисциплина: *«Управление IT-проектами для корпоративного обучения»*
 
 [Открыть портфолио на GitHub Pages](https://lyoshagodx.github.io/isr-portfolio/)
+
+## Инвариативные самостоятельные работы
 
 | ИСР | Работа | Отчёт | Демонстрация |
 | --- | --- | --- | --- |
@@ -25,18 +28,3 @@
 | 2.1 | Прототип технического задания для Quizzle | [Структура и примерное содержание ТЗ](works/vsr-2.1-quizzle-tz/README.md) | |
 | 3.2 | Спецификация модуля CSV-экспорта Quizzle | [Полный раздел 5 ТЗ и критерии приёмки](works/vsr-3.2-quizzle-module/README.md) | |
 | 4.2 | Scrum в разработке продукта для корпоративного обучения | [Анализ и пример двух спринтов](works/vsr-4.2-scrum/README.md) | |
-
-## История работ
-
-Коммиты шести исходных репозиториев входят в историю `main` с исходными SHA. Таблица ведёт к последнему коммиту каждой работы перед объединением.
-
-| Исходный репозиторий | Последний коммит | Коммитов |
-| --- | --- | ---: |
-| `git-practice-report` | [`bd6e1e8`](https://github.com/LyoshaGodX/isr-portfolio/tree/bd6e1e864c7d1125db92d8d4b8aec96f86416255) | 4 |
-| `gantt_edu_project_demo` | [`a40e4b3`](https://github.com/LyoshaGodX/isr-portfolio/tree/a40e4b390fb49ae13a1823445c1c99e50338d77d) | 3 |
-| `project-workshop-gh-pages` | [`44a57f2`](https://github.com/LyoshaGodX/isr-portfolio/tree/44a57f2996ac760c7a4c0933c1c6e097c96ae93c) | 2 |
-| `scrum-glossary-web-slideshow` | [`8125d14`](https://github.com/LyoshaGodX/isr-portfolio/tree/8125d147e6591048e824da3a2fc8d838948096a0) | 6 |
-| `moodle-usability` | [`2d7d360`](https://github.com/LyoshaGodX/isr-portfolio/tree/2d7d36062e8d8f26e7bd1fd642b94c58cf664a3b) | 7 |
-| `quizzle-csv-export-report` | [`22c0c2c`](https://github.com/LyoshaGodX/isr-portfolio/tree/22c0c2c68062fe496a66ff61834947df8b1e8ca5) | 3 |
-
-GitHub Pages публикует содержимое каталога `docs/` из ветки `main`. Для локального просмотра откройте `docs/index.html` в браузере.
