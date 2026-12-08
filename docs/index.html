@@ -223,40 +223,150 @@ SPEC,<span class="code-highlight">'=1+1</span>,0,3,0,2026-10-05T13:00:00.000Z</c
       </div>
     </section>
 
-    <section class="conclusion" id="results" data-stop="Мои результаты"><div class="container"><span class="eyebrow">Итог комплекса работ</span><h2>Я связал решения<br><em>с проверяемым результатом.</em></h2><div class="conclusion-grid"><p>История Git подтверждает изменения. План объясняет сроки и ограничения. Макет показывает пользовательский путь. Наблюдения раскрывают затруднения, а тесты проверяют новую функцию.</p><div><p>Я научился вести работу с репозиторием, декомпозировать проект, оценивать риски, проектировать интерфейс и оформлять доработку через issue и Pull Request.</p><a class="button button-light" href="#materials">Открыть все материалы <span aria-hidden="true">↗</span></a></div></div></div></section>
-
     <section class="chapter chapter-vsr" id="vsr" aria-labelledby="vsr-title">
-      <div class="container materials" data-stop="Вариативные самостоятельные работы">
-        <div class="work-heading">
-          <div><h2 id="vsr-title">Вариативные самостоятельные работы</h2></div>
+      <div class="container chapter-content">
+        <div class="vsr-opening" data-stop="Вариативные самостоятельные работы">
+          <h2 id="vsr-title">Вариативные самостоятельные работы</h2>
+          <nav class="vsr-nav" aria-label="Работы ВСР">
+            <a href="#vsr-1-2">1.2 · Tailwind</a>
+            <a href="#vsr-2-1">2.1 · Прототип ТЗ</a>
+            <a href="#vsr-3-2">3.2 · Требования к CSV</a>
+            <a href="#vsr-4-2">4.2 · Scrum</a>
+          </nav>
         </div>
-        <div class="materials-list">
-          <article class="material-row">
-            <span>ВСР 1.2</span>
-            <div><h3>CSS-фреймворки и макет на Tailwind</h3><p>Сравнение Tailwind, Bootstrap и Bulma. Панель координатора обучения с фильтрами и выгрузкой.</p></div>
-            <div class="material-links">
-              <a href="https://github.com/LyoshaGodX/isr-portfolio/blob/main/works/vsr-1.2-tailwind/README.md" aria-label="Отчёт ВСР 1.2 по CSS-фреймворкам">Отчёт <span aria-hidden="true">↗</span></a>
-              <a href="vsr-1.2-tailwind/" aria-label="Интерактивный макет Пульс обучения">Макет <span aria-hidden="true">↗</span></a>
+
+        <article class="work-block" id="vsr-1-2" aria-labelledby="vsr-tailwind-title" data-stop="ВСР 1.2. CSS-фреймворки и Tailwind">
+          <div class="work-heading">
+            <div><span class="eyebrow">ВСР 1.2</span><h3 id="vsr-tailwind-title">CSS-фреймворки для быстрого прототипирования</h3></div>
+            <a class="source-link" href="https://github.com/LyoshaGodX/isr-portfolio/blob/main/works/vsr-1.2-tailwind/README.md">Полный обзор <span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="body-lead narrow">Для панели корпоративного обучения я сравнил три фреймворка. Координатору нужно быстро оценить прогресс программы, найти модуль с просрочкой и выгрузить отобранные строки.</p>
+          <div class="vsr-subsection table-scroll" role="region" aria-label="Сравнение трёх CSS-фреймворков" tabindex="0">
+            <table class="vsr-table vsr-comparison">
+              <thead><tr><th scope="col">Фреймворк</th><th scope="col">Как собрать первый экран</th><th scope="col">Адаптация и настройка</th><th scope="col">Интерактивность и сборка</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Tailwind CSS</th><td>Сетка, карточки и таблица собираются из утилит в HTML.</td><td>Префиксы <code>sm:</code>, <code>lg:</code>, <code>xl:</code> меняют раскладку. Цвета и шрифт задаются в <code>@theme</code>.</td><td>Для действий нужны HTML и JavaScript. CLI собирает локальный CSS.</td></tr>
+                <tr><th scope="row">Bootstrap</th><td>Готовые карточки, таблицы, формы и сетка ускоряют типовой экран.</td><td>Адаптивные колонки, CSS-переменные и Sass. Для собственной компоновки потребуется настройка компонентов.</td><td>Есть готовые JS-компоненты. Для запуска доступны собранные CSS и JS.</td></tr>
+                <tr><th scope="row">Bulma</th><td>Секции, колонки и карточки дают основу для черновика.</td><td>Flexbox-сетка и адаптивные модификаторы. Тема настраивается через CSS-переменные и Sass.</td><td>Состояния оформлены в CSS. Переключение и фильтрацию реализует приложение.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="vsr-subsection vsr-copy">
+            <h4>Почему я выбрал Tailwind</h4>
+            <p>В макете важны собственная компоновка и быстрые правки под разные экраны. На широком экране меню занимает отдельную колонку, на узком переносится наверх. Сетка показателей меняется с двух колонок на четыре, а цвета, шрифт, фокус и недоступность кнопок заданы утилитами Tailwind. Для GitHub Pages я собрал CSS через Tailwind CLI. Поиск, фильтры, карточки и выгрузку реализовал на JavaScript.</p>
+          </div>
+          <figure class="vsr-preview">
+            <figcaption>
+              <div><h4>Пульс обучения</h4><p>Рабочий макет на демонстрационных данных. Попробуйте фильтр по просрочке или поиск по названию.</p></div>
+              <a class="source-link" href="vsr-1.2-tailwind/">Открыть отдельно <span aria-hidden="true">↗</span></a>
+            </figcaption>
+            <iframe src="vsr-1.2-tailwind/" title="Интерактивный макет Tailwind «Пульс обучения»" loading="lazy"></iframe>
+          </figure>
+        </article>
+
+        <article class="work-block" id="vsr-2-1" aria-labelledby="vsr-tz-title" data-stop="ВСР 2.1. Прототип ТЗ">
+          <div class="work-heading">
+            <div><span class="eyebrow">ВСР 2.1</span><h3 id="vsr-tz-title">Прототип технического задания для Quizzle</h3></div>
+            <a class="source-link" href="https://github.com/LyoshaGodX/isr-portfolio/blob/main/works/vsr-2.1-quizzle-tz/README.md">ТЗ в Markdown <span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="body-lead narrow">Преподавателю нужно выгружать результаты тренировочного теста для анализа в таблице. В прототипе ТЗ я зафиксировал, что входит в доработку, какие материалы сдаёт разработчик и как проверить результат.</p>
+          <div class="vsr-subsection">
+            <table class="vsr-table">
+              <thead><tr><th scope="col">Раздел ТЗ</th><th scope="col">Содержание для Quizzle</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">1. Общие сведения</th><td>Страница результатов <code>PracticeResults</code>. Пользователь — преподаватель или сотрудник учебного центра с доступом к результатам.</td></tr>
+                <tr><th scope="row">2. Назначение и цель</th><td>Получить CSV для табличного анализа. Каждая сохранённая попытка занимает отдельную строку.</td></tr>
+                <tr><th scope="row">3. Границы</th><td>Кнопка и формирование файла на клиенте. Авторизация, получение результатов и Excel остаются частью существующего приложения.</td></tr>
+                <tr><th scope="row">4. Сценарий</th><td>Загрузить результаты теста, нажать <code>Als CSV herunterladen</code>, скачать файл и открыть его с кодировкой UTF-8.</td></tr>
+                <tr><th scope="row">5. Требования к модулю</th><td>Интерфейс, формат записи и правила для пустого набора, повторов и специальных символов. <a class="source-link" href="#vsr-3-2">Читать раздел 5 <span aria-hidden="true">↓</span></a></td></tr>
+                <tr><th scope="row">6. Качество и ограничения</th><td>Кнопки помещаются на узком экране. Публичные примеры используют синтетические данные.</td></tr>
+                <tr><th scope="row">7. Состав поставки</th><td>Клиентский модуль, изменённая страница, тесты, примеры выгрузок и инструкция запуска.</td></tr>
+                <tr><th scope="row">8. Приёмка</th><td>Обычные данные, пустой набор, особые символы, узкий экран и повторная проверка Excel. Для каждого сценария фиксируется результат.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+
+        <article class="work-block" id="vsr-3-2" aria-labelledby="vsr-csv-title" data-stop="ВСР 3.2. Требования к CSV-экспорту">
+          <div class="work-heading">
+            <div><span class="eyebrow">ВСР 3.2</span><h3 id="vsr-csv-title">Раздел 5 ТЗ. Модуль CSV-экспорта</h3></div>
+            <a class="source-link" href="https://github.com/LyoshaGodX/isr-portfolio/blob/main/works/vsr-3.2-quizzle-module/README.md">Полная спецификация <span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="body-lead narrow">Модуль получает код теста и уже загруженные результаты. Нажатие на кнопку использует данные текущего теста без нового запроса к серверу. Повторные и незавершённые попытки выгружаются отдельными записями.</p>
+          <div class="vsr-subsection">
+            <h4>Поля файла в порядке записи</h4>
+            <table class="vsr-table">
+              <thead><tr><th scope="col">Столбец</th><th scope="col">Что записывается</th></tr></thead>
+              <tbody>
+                <tr><th scope="row"><code>Practice code</code></th><td>Код текущего теста.</td></tr>
+                <tr><th scope="row"><code>Name</code></th><td>Имя из попытки. Пустое поле, если имени нет.</td></tr>
+                <tr><th scope="row"><code>Score</code></th><td>Набранный балл, включая дробное значение. При отсутствии — 0.</td></tr>
+                <tr><th scope="row"><code>Total</code></th><td>Число вопросов. Если оно недоступно, берётся поле <code>attempt.total</code>. При отсутствии обоих значений — 0.</td></tr>
+                <tr><th scope="row"><code>Percentage</code></th><td><code>Score ÷ Total × 100</code> с округлением до двух знаков. При нулевом <code>Total</code> — 0.</td></tr>
+                <tr><th scope="row"><code>Timestamp</code></th><td>Время попытки в исходном виде. Пустое поле, если значения нет.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="vsr-subsection vsr-copy">
+            <h4>Формат файла и состояния экспорта</h4>
+            <p>CSV сохраняется в UTF-8 с BOM, запятой между полями и CRLF между записями. Поля с запятыми, кавычками или переносами заключаются в кавычки. Кавычка внутри поля удваивается. Формулоподобный текст получает начальный апостроф.</p>
+            <p>Пустой набор даёт файл с одним заголовком. Ошибка доступа или загрузки блокирует экспорт. При успешном запуске скачивания отображается имя файла, при сбое — сообщение об ошибке. Кнопка Excel остаётся рядом с CSV, в том числе на узком экране.</p>
+          </div>
+          <div class="vsr-subsection">
+            <h4>Приёмочные проверки</h4>
+            <table class="vsr-table">
+              <thead><tr><th scope="col">Сценарий</th><th scope="col">Критерий успешности</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Панель</th><td>CSV доступен с клавиатуры. Обе кнопки видны на широком и узком экранах.</td></tr>
+                <tr><th scope="row">Повторы</th><td>В наборе <code>NORM</code> три записи. Две попытки одного участника сохранены, результат 2 из 3 даёт <code>66.67</code>.</td></tr>
+                <tr><th scope="row">Пустой набор и ошибка доступа</th><td><code>EMPT</code> содержит только заголовок. Для недоступных результатов загрузка файла не начинается.</td></tr>
+                <tr><th scope="row">Особые символы</th><td>Парсер читает пять записей <code>SPEC</code> с кириллицей, кавычками, запятыми и переносами. Проверяются BOM, CRLF и апостроф.</td></tr>
+                <tr><th scope="row">Повтор и сбой скачивания</th><td>Формируются ожидаемые имя и MIME. При сбое появляется уведомление, временные ресурсы освобождаются.</td></tr>
+                <tr><th scope="row">Регрессия</th><td>XLSX открывается после CSV. Аналитика доступна. Нажатие CSV не отправляет новый запрос за результатами.</td></tr>
+              </tbody>
+            </table>
+            <div class="vsr-nav" aria-label="Материалы по CSV">
+              <a href="quizzle-csv-export-report/samples/practice-results_NORM_2026-10-05.csv" download>Скачать пример CSV</a>
+              <a href="quizzle-csv-export-report/">Отчёт по реализации</a>
             </div>
-          </article>
-          <article class="material-row">
-            <span>ВСР 2.1</span>
-            <div><h3>Прототип технического задания для Quizzle</h3><p>Структура ТЗ, сценарий CSV-экспорта, состав поставки и порядок приёмки.</p></div>
-            <div class="material-links"><a href="https://github.com/LyoshaGodX/isr-portfolio/blob/main/works/vsr-2.1-quizzle-tz/README.md" aria-label="Прототип ТЗ для Quizzle по ВСР 2.1">Прототип ТЗ <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="material-row">
-            <span>ВСР 3.2</span>
-            <div><h3>Раздел ТЗ на модуль CSV-экспорта</h3><p>Спецификация интерфейса и формата файла, обработка пограничных случаев и шесть приёмочных проверок.</p></div>
-            <div class="material-links"><a href="https://github.com/LyoshaGodX/isr-portfolio/blob/main/works/vsr-3.2-quizzle-module/README.md" aria-label="Раздел ТЗ на CSV-экспорт по ВСР 3.2">Раздел 5 ТЗ <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="material-row">
-            <span>ВСР 4.2</span>
-            <div><h3>Scrum для продукта корпоративного обучения</h3><p>Команда, события и артефакты на примере двух спринтов разработки учебной панели.</p></div>
-            <div class="material-links"><a href="https://github.com/LyoshaGodX/isr-portfolio/blob/main/works/vsr-4.2-scrum/README.md" aria-label="Отчёт по Scrum для ВСР 4.2">Отчёт <span aria-hidden="true">↗</span></a></div>
-          </article>
-        </div>
+          </div>
+        </article>
+
+        <article class="work-block" id="vsr-4-2" aria-labelledby="vsr-scrum-title" data-stop="ВСР 4.2. Scrum в разработке">
+          <div class="work-heading">
+            <div><span class="eyebrow">ВСР 4.2</span><h3 id="vsr-scrum-title">Scrum в разработке продукта для корпоративного обучения</h3></div>
+            <a class="source-link" href="https://github.com/LyoshaGodX/isr-portfolio/blob/main/works/vsr-4.2-scrum/README.md">Отчёт по Scrum <span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="body-lead narrow">Scrum строится на прозрачности, инспекции и адаптации. Для панели обучения это означает показать координатору рабочий сценарий, посмотреть, где он затрудняется, и уточнить порядок задач по результатам проверки.</p>
+          <div class="vsr-subsection">
+            <h4>Кто за что отвечает</h4>
+            <dl class="vsr-definitions">
+              <div><dt>Product Owner</dt><dd>Определяет цель продукта и порядок задач. Для панели ставит обнаружение просрочек выше второстепенных улучшений.</dd></div>
+              <div><dt>Scrum Master</dt><dd>Помогает наладить работу по Scrum. Например, организует проверку сценариев с координаторами и помогает устранить препятствия.</dd></div>
+              <div><dt>Developers</dt><dd>Планируют и выполняют работу спринта, от интерфейса и тестовых данных до проверки результата.</dd></div>
+            </dl>
+          </div>
+          <div class="vsr-subsection vsr-copy">
+            <h4>Как устроен спринт</h4>
+            <p>На Sprint Planning команда формулирует цель и выбирает работу. На Daily Scrum разработчики сверяют продвижение и уточняют план. На Sprint Review команда и координаторы проверяют результат, а на Sprint Retrospective обсуждают, как улучшить способ работы.</p>
+            <p>Product Backlog связан с целью продукта. Sprint Backlog объединяет цель спринта, отобранные задачи и план их выполнения. Готовый инкремент соответствует Definition of Done. Для макета это рабочая страница, пройденный сценарий на широком и узком экранах и проверка с клавиатуры.</p>
+          </div>
+          <div class="vsr-subsection">
+            <h4>Учебный пример двухнедельных спринтов</h4>
+            <table class="vsr-table">
+              <thead><tr><th scope="col">Спринт</th><th scope="col">Инкремент</th><th scope="col">Что проверить с координатором</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">1. Найти просрочку</th><td>Сводка, таблица, фильтр и карточка модуля.</td><td>Найти модуль «Защита данных» и увидеть четыре просроченных назначения.</td></tr>
+                <tr><th scope="row">2. Подготовить отчёт</th><td>Выгрузка текущей выборки, пустое состояние и адаптация панели.</td><td>Отфильтровать модули, скачать CSV и сверить число записей с таблицей.</td></tr>
+              </tbody>
+            </table>
+            <p class="vsr-note">Если координатор пропускает фильтр, следующим изменением может стать более заметный переход из блока просрочек. Для сравнения вариантов можно измерять время до обнаружения модуля и долю выполненных сценариев без подсказки.</p>
+          </div>
+        </article>
       </div>
     </section>
+
+    <section class="conclusion" id="results" data-stop="Мои результаты"><div class="container"><span class="eyebrow">Итог комплекса работ</span><h2>Я связал решения<br><em>с проверяемым результатом.</em></h2><div class="conclusion-grid"><p>История Git подтверждает изменения. План объясняет сроки и ограничения. Макет показывает пользовательский путь. Наблюдения раскрывают затруднения, а тесты проверяют новую функцию.</p><div><p>Я научился вести работу с репозиторием, декомпозировать проект, оценивать риски, проектировать интерфейс и оформлять доработку через issue и Pull Request.</p><a class="button button-light" href="#materials">Открыть все материалы <span aria-hidden="true">↗</span></a></div></div></div></section>
 
     <section class="materials container" id="materials" data-stop="Все материалы"><div class="work-heading"><div><span class="eyebrow">Для проверки и демонстрации</span><h2>Материалы моих работ</h2></div><a class="source-link" href="https://github.com/LyoshaGodX" target="_blank" rel="noopener noreferrer">Мой GitHub <span aria-hidden="true">↗</span></a></div><div class="materials-list"><article class="material-row"><span>ИСР 1.1</span><div><h3>Базовые операции Git</h3><p>Коммиты, ветка, слияние и контрольный клон</p></div><div class="material-links"><a href="https://github.com/LyoshaGodX/isr-portfolio/tree/main/works/isr-1.1-git" target="_blank" rel="noopener noreferrer" aria-label="Отчёт: Базовые операции Git">Отчёт <span aria-hidden="true">↗</span></a></div></article>
 <article class="material-row"><span>ИСР 1.2</span><div><h3>План и риски «Проектной мастерской»</h3><p>Диаграмма Ганта, реестр рисков и критерии готовности</p></div><div class="material-links"><a href="https://github.com/LyoshaGodX/isr-portfolio/tree/main/works/isr-1.2-gantt" target="_blank" rel="noopener noreferrer" aria-label="Отчёт: План и риски «Проектной мастерской»">Отчёт <span aria-hidden="true">↗</span></a></div></article>
@@ -269,7 +379,7 @@ SPEC,<span class="code-highlight">'=1+1</span>,0,3,0,2026-10-05T13:00:00.000Z</c
   </main>
 
   <footer class="site-footer container"><a class="brand" href="#top"><span class="brand-mark">АК<span></span></span><span>Клементьев Алексей Александрович<br><small>2ом_КЭО/25</small></span></a><span>Образовательные IT-проекты · 2026</span><a href="#top" class="back-to-top">Наверх <span aria-hidden="true">↑</span></a></footer>
-  <div class="presentation-controls" hidden><button type="button" data-present-prev aria-label="Предыдущий раздел">←</button><div><span id="presentation-count">01 / 21</span><b id="presentation-title">Начало</b></div><button type="button" data-present-next aria-label="Следующий раздел">→</button><button type="button" data-present-close aria-label="Выйти из режима защиты">×</button></div>
+  <div class="presentation-controls" hidden><button type="button" data-present-prev aria-label="Предыдущий раздел">←</button><div><span id="presentation-count">01 / 25</span><b id="presentation-title">Начало</b></div><button type="button" data-present-next aria-label="Следующий раздел">→</button><button type="button" data-present-close aria-label="Выйти из режима защиты">×</button></div>
   <dialog class="image-dialog" aria-labelledby="image-dialog-title"><div class="dialog-header"><div><span class="eyebrow">Исходный скриншот</span><h2 id="image-dialog-title"></h2></div><button type="button" class="dialog-close" aria-label="Закрыть изображение">×</button></div><div class="dialog-image-wrap"><img alt="" id="dialog-image"></div><p class="dialog-hint">Длинный скриншот можно прокрутить. Esc закрывает окно.</p></dialog>
   <div class="gantt-detail" role="status" aria-live="polite" hidden></div>
   <noscript><p class="noscript-note">Без JavaScript доступны тексты, отчёты, диаграмма Ганта и первый экран макета. Интерактивные галереи и переключение показателей работают при включённом JavaScript.</p></noscript>
