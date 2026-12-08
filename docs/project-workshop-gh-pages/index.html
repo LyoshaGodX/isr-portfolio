@@ -1,0 +1,608 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Дизайн-макет компонента образовательной среды «Проектная мастерская»">
+  <title>Проектная мастерская — дизайн-макет</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/css/styles.css" rel="stylesheet">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark"><i class="bi bi-grid-1x2-fill"></i></div>
+        <div>
+          <div class="brand-title">Проектная мастерская</div>
+          <div class="brand-subtitle">Учебный дизайн-макет</div>
+        </div>
+      </div>
+
+      <nav class="nav flex-column nav-app mt-4" aria-label="Навигация">
+        <a class="nav-link" href="#home" data-route="home"><i class="bi bi-house-door"></i><span>О макете</span></a>
+        <div class="nav-caption">Экраны продукта</div>
+        <a class="nav-link" href="#projects" data-route="projects"><i class="bi bi-collection"></i><span>Мои проекты</span></a>
+        <a class="nav-link" href="#project" data-route="project"><i class="bi bi-kanban"></i><span>Карточка проекта</span></a>
+        <a class="nav-link" href="#tasks" data-route="tasks"><i class="bi bi-list-check"></i><span>Этапы и задачи</span></a>
+        <a class="nav-link" href="#checkpoint" data-route="checkpoint"><i class="bi bi-flag"></i><span>Контрольная точка</span></a>
+        <a class="nav-link" href="#teacher" data-route="teacher"><i class="bi bi-speedometer2"></i><span>Панель преподавателя</span></a>
+        <a class="nav-link" href="#create" data-route="create"><i class="bi bi-plus-square"></i><span>Создание проекта</span></a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="small text-secondary-emphasis">Дисциплина</div>
+        <div class="sidebar-course">Управление IT-проектами для корпоративного обучения</div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button type="button" class="btn icon-btn d-lg-none" id="sidebarToggle" aria-label="Открыть меню" aria-controls="sidebar" aria-expanded="false">
+          <i class="bi bi-list"></i>
+        </button>
+        <div class="topbar-title-wrap">
+          <div class="eyebrow">Цифровая образовательная среда</div>
+          <h1 class="topbar-title" id="pageTitle">О дизайн-макете</h1>
+        </div>
+        <div class="user-chip">
+          <div class="avatar">АК</div>
+          <div class="d-none d-sm-block">
+            <div class="user-name">Алексей Клементьев</div>
+            <div class="user-role">Студент</div>
+          </div>
+        </div>
+      </header>
+
+      <div class="content">
+
+        <!-- HOME -->
+        <section class="screen" data-screen="home">
+          <div class="hero-panel">
+            <div class="row align-items-center g-4">
+              <div class="col-xl-8">
+                <span class="soft-badge mb-3">Учебный проект · UI/UX mockup</span>
+                <h2 class="display-title">Дизайн-макет компонента<br>«Проектная мастерская»</h2>
+                <p class="lead-copy mt-3">
+                  Демонстрационный веб-макет компонента образовательной среды для организации командной проектной деятельности обучающихся: постановка задач, контроль этапов, сдача результатов и обратная связь преподавателя.
+                </p>
+                <div class="d-flex flex-wrap gap-2 mt-4">
+                  <a href="#projects" class="btn btn-primary btn-lg"><i class="bi bi-play-fill me-2"></i>Открыть макет</a>
+                  <a href="#teacher" class="btn btn-light btn-lg border"><i class="bi bi-mortarboard me-2"></i>Роль преподавателя</a>
+                </div>
+              </div>
+              <div class="col-xl-4">
+                <div class="hero-visual">
+                  <div class="visual-card visual-card-a">
+                    <span>Прогресс команды</span><strong>72%</strong>
+                    <div class="mini-progress"><div style="width:72%"></div></div>
+                  </div>
+                  <div class="visual-card visual-card-b">
+                    <span>Ближайший этап</span><strong>Прототип</strong><small>до 18 сентября</small>
+                  </div>
+                  <div class="visual-card visual-card-c">
+                    <i class="bi bi-check2-circle"></i><span>7 задач выполнено</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="row g-4 mt-1">
+            <div class="col-xl-7">
+              <div class="surface-card h-100">
+                <div class="section-kicker">О продукте</div>
+                <h3>Назначение компонента</h3>
+                <p>
+                  «Проектная мастерская» — модуль цифровой образовательной среды образовательного учреждения. Он связывает работу обучающихся над учебными проектами с управленческими функциями преподавателя.
+                </p>
+                <div class="feature-grid mt-4">
+                  <div class="feature-item"><i class="bi bi-people"></i><div><strong>Командная работа</strong><span>Состав команд, роли и ответственность.</span></div></div>
+                  <div class="feature-item"><i class="bi bi-signpost-split"></i><div><strong>Этапы и задачи</strong><span>Дедлайны, статусы и прогресс проекта.</span></div></div>
+                  <div class="feature-item"><i class="bi bi-upload"></i><div><strong>Сдача результатов</strong><span>Ссылки, файлы и комментарии к контрольным точкам.</span></div></div>
+                  <div class="feature-item"><i class="bi bi-chat-square-text"></i><div><strong>Обратная связь</strong><span>Проверка, замечания и возврат на доработку.</span></div></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-xl-5">
+              <div class="surface-card h-100">
+                <div class="section-kicker">Данные работы</div>
+                <h3>Информация о студенте</h3>
+                <dl class="info-list mt-4">
+                  <div><dt>Студент</dt><dd>Клементьев Алексей Александрович</dd></div>
+                  <div><dt>Группа</dt><dd>2ом_КЭО/25</dd></div>
+                  <div><dt>Дисциплина</dt><dd>«Управление IT-проектами для корпоративного обучения»</dd></div>
+                  <div><dt>Дата</dt><dd>10.09.2026</dd></div>
+                </dl>
+              </div>
+            </div>
+          </div>
+
+          <div class="surface-card mt-4">
+            <div class="section-kicker">Состав макета</div>
+            <div class="d-flex flex-wrap justify-content-between align-items-end gap-3">
+              <div>
+                <h3 class="mb-1">6 ключевых экранов</h3>
+                <p class="mb-0 text-secondary">Связный сценарий обучающегося и отдельный сценарий преподавателя.</p>
+              </div>
+            </div>
+            <div class="screen-catalog mt-4">
+              <a href="#projects" class="catalog-card"><span>01</span><strong>Мои проекты</strong><small>Навигация по учебным проектам</small></a>
+              <a href="#project" class="catalog-card"><span>02</span><strong>Карточка проекта</strong><small>Цель, команда, прогресс</small></a>
+              <a href="#tasks" class="catalog-card"><span>03</span><strong>Этапы и задачи</strong><small>Рабочая доска команды</small></a>
+              <a href="#checkpoint" class="catalog-card"><span>04</span><strong>Контрольная точка</strong><small>Сдача и проверка результата</small></a>
+              <a href="#teacher" class="catalog-card"><span>05</span><strong>Панель преподавателя</strong><small>Сводный контроль групп</small></a>
+              <a href="#create" class="catalog-card"><span>06</span><strong>Создание проекта</strong><small>Настройка нового проекта</small></a>
+            </div>
+          </div>
+
+          <div class="row g-4 mt-1">
+            <div class="col-lg-7">
+              <div class="surface-card h-100">
+                <div class="section-kicker">Пользовательские сценарии</div>
+                <h3>Что демонстрирует макет</h3>
+                <div class="flow mt-4">
+                  <span>Мои проекты</span><i class="bi bi-arrow-right"></i><span>Проект</span><i class="bi bi-arrow-right"></i><span>Задачи</span><i class="bi bi-arrow-right"></i><span>Контрольная точка</span><i class="bi bi-arrow-right"></i><span>Сдача</span>
+                </div>
+                <div class="flow mt-3">
+                  <span>Панель преподавателя</span><i class="bi bi-arrow-right"></i><span>Команда</span><i class="bi bi-arrow-right"></i><span>Прогресс</span><i class="bi bi-arrow-right"></i><span>Проверка результата</span>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-5">
+              <div class="surface-card h-100">
+                <div class="section-kicker">Инструменты</div>
+                <h3>Технологии макета</h3>
+                <div class="tech-list mt-4">
+                  <div><i class="bi bi-filetype-html"></i><span><strong>HTML5</strong><small>Структура экранов</small></span></div>
+                  <div><i class="bi bi-bootstrap"></i><span><strong>Bootstrap 5.3</strong><small>Сетка и UI-компоненты</small></span></div>
+                  <div><i class="bi bi-code-slash"></i><span><strong>JavaScript</strong><small>Интерактивные сценарии</small></span></div>
+                  <div><i class="bi bi-github"></i><span><strong>GitHub Pages</strong><small>Публикация статического сайта</small></span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="screen" data-screen="projects">
+          <div class="page-head">
+            <div>
+              <div class="section-kicker">Экран обучающегося</div>
+              <h2>Мои проекты</h2>
+              <p>Все учебные проекты, в которых вы участвуете.</p>
+            </div>
+            <button class="btn btn-primary" data-go="project"><i class="bi bi-arrow-right me-2"></i>Открыть текущий</button>
+          </div>
+
+          <div class="stat-row">
+            <div class="stat-card"><span>Активные проекты</span><strong>3</strong><small>2 без просрочек</small></div>
+            <div class="stat-card"><span>Задачи на неделю</span><strong>7</strong><small>3 приоритетных</small></div>
+            <div class="stat-card"><span>На проверке</span><strong>2</strong><small>ожидают преподавателя</small></div>
+            <div class="stat-card"><span>Средний прогресс</span><strong>64%</strong><small>по активным проектам</small></div>
+          </div>
+
+          <div class="toolbar surface-card mt-4">
+            <div class="input-group search-box">
+              <span class="input-group-text"><i class="bi bi-search"></i></span>
+              <input type="search" class="form-control" id="projectSearch" placeholder="Найти проект" aria-label="Поиск проектов">
+            </div>
+            <div class="btn-group" role="group" aria-label="Фильтр проектов">
+              <button type="button" class="btn btn-light border active project-filter" data-filter="all" aria-pressed="true">Все</button>
+              <button type="button" class="btn btn-light border project-filter" data-filter="active" aria-pressed="false">Активные</button>
+              <button type="button" class="btn btn-light border project-filter" data-filter="review" aria-pressed="false">На проверке</button>
+              <button type="button" class="btn btn-light border project-filter" data-filter="done" aria-pressed="false">Завершённые</button>
+            </div>
+          </div>
+
+          <div class="project-grid mt-4" id="projectGrid">
+            <article class="project-card" data-status="active" data-title="Цифровой гид первокурсника">
+              <div class="project-card-top"><span class="status-pill status-active">В работе</span><button type="button" class="icon-btn" aria-label="Действия с проектом «Цифровой гид первокурсника»" data-toast="Меню действий показано в демонстрационном режиме"><i class="bi bi-three-dots"></i></button></div>
+              <h3>Цифровой гид первокурсника</h3>
+              <p>Командный проект · Информационные технологии</p>
+              <div class="project-meta"><span><i class="bi bi-people"></i> 5 участников</span><span><i class="bi bi-calendar3"></i> до 30.09</span></div>
+              <div class="progress-label"><span>Прогресс</span><strong>72%</strong></div>
+              <div class="progress"><div class="progress-bar" style="width:72%"></div></div>
+              <div class="next-task"><small>Ближайшая контрольная точка</small><strong>Интерактивный прототип</strong><span>18 сентября</span></div>
+              <button class="btn btn-outline-primary w-100 mt-3" data-go="project">Перейти к проекту</button>
+            </article>
+
+            <article class="project-card" data-status="review" data-title="Медиаархив истории колледжа">
+              <div class="project-card-top"><span class="status-pill status-review">На проверке</span><button type="button" class="icon-btn" aria-label="Действия с проектом «Медиаархив истории колледжа»" data-toast="Меню действий показано в демонстрационном режиме"><i class="bi bi-three-dots"></i></button></div>
+              <h3>Медиаархив истории колледжа</h3>
+              <p>Проектная практика · Медиакоммуникации</p>
+              <div class="project-meta"><span><i class="bi bi-people"></i> 4 участника</span><span><i class="bi bi-calendar3"></i> до 10.10</span></div>
+              <div class="progress-label"><span>Прогресс</span><strong>58%</strong></div>
+              <div class="progress"><div class="progress-bar" style="width:58%"></div></div>
+              <div class="next-task"><small>Текущий этап</small><strong>Согласование медиаматериалов</strong><span>Результат отправлен</span></div>
+              <button type="button" class="btn btn-outline-primary w-100 mt-3" data-toast="Карточка этого проекта не входит в демонстрационный сценарий">Открыть</button>
+            </article>
+
+            <article class="project-card" data-status="active" data-title="Экологический мониторинг кампуса">
+              <div class="project-card-top"><span class="status-pill status-risk">Есть риск</span><button type="button" class="icon-btn" aria-label="Действия с проектом «Экологический мониторинг кампуса»" data-toast="Меню действий показано в демонстрационном режиме"><i class="bi bi-three-dots"></i></button></div>
+              <h3>Экологический мониторинг кампуса</h3>
+              <p>Исследовательский проект · Естественные науки</p>
+              <div class="project-meta"><span><i class="bi bi-people"></i> 6 участников</span><span><i class="bi bi-calendar3"></i> до 21.10</span></div>
+              <div class="progress-label"><span>Прогресс</span><strong>41%</strong></div>
+              <div class="progress"><div class="progress-bar" style="width:41%"></div></div>
+              <div class="next-task"><small>Внимание</small><strong>Сбор данных отстаёт на 2 дня</strong><span>Нужна корректировка плана</span></div>
+              <button type="button" class="btn btn-outline-primary w-100 mt-3" data-toast="Карточка этого проекта не входит в демонстрационный сценарий">Открыть</button>
+            </article>
+
+            <article class="project-card" data-status="done" data-title="Навигатор цифровой безопасности">
+              <div class="project-card-top"><span class="status-pill status-done">Завершён</span><button type="button" class="icon-btn" aria-label="Действия с проектом «Навигатор цифровой безопасности»" data-toast="Меню действий показано в демонстрационном режиме"><i class="bi bi-three-dots"></i></button></div>
+              <h3>Навигатор цифровой безопасности</h3>
+              <p>Учебный проект · Информационная безопасность</p>
+              <div class="project-meta"><span><i class="bi bi-people"></i> 5 участников</span><span><i class="bi bi-calendar-check"></i> 28.05</span></div>
+              <div class="progress-label"><span>Прогресс</span><strong>100%</strong></div>
+              <div class="progress"><div class="progress-bar" style="width:100%"></div></div>
+              <div class="next-task"><small>Результат</small><strong>Оценка: 92 / 100</strong><span>Проект принят</span></div>
+              <button type="button" class="btn btn-outline-secondary w-100 mt-3" data-toast="Архив проекта показан в демонстрационном режиме">Посмотреть архив</button>
+            </article>
+          </div>
+          <div class="project-empty surface-card mt-4" id="projectEmpty" hidden role="status">
+            <i class="bi bi-search"></i>
+            <strong>Проекты не найдены</strong>
+            <span>Измените поисковый запрос или выберите другой фильтр.</span>
+          </div>
+        </section>
+
+        <!-- PROJECT -->
+        <section class="screen" data-screen="project">
+          <div class="page-head">
+            <div>
+              <div class="breadcrumbs"><a href="#projects">Мои проекты</a><i class="bi bi-chevron-right"></i><span>Цифровой гид первокурсника</span></div>
+              <h2>Цифровой гид первокурсника</h2>
+              <p>Создание интерактивного веб-ресурса для адаптации новых обучающихся.</p>
+            </div>
+            <span class="status-pill status-active">В работе</span>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-xl-8">
+              <div class="surface-card">
+                <div class="project-summary">
+                  <div class="summary-progress">
+                    <div class="ring"><span>72%</span></div>
+                    <div><small>Общий прогресс</small><strong>13 из 18 задач</strong></div>
+                  </div>
+                  <div class="summary-item"><small>Срок проекта</small><strong>01.09 — 30.09</strong><span>осталось 20 дней</span></div>
+                  <div class="summary-item"><small>Следующий этап</small><strong>Прототип</strong><span>до 18 сентября</span></div>
+                </div>
+              </div>
+
+              <div class="surface-card mt-4">
+                <div class="card-title-row">
+                  <div><div class="section-kicker">Текущий фокус</div><h3>Этап «Прототипирование»</h3></div>
+                  <span class="status-pill status-active">4 / 6 задач</span>
+                </div>
+                <div class="progress mt-3 mb-4"><div class="progress-bar" style="width:67%"></div></div>
+                <div class="timeline-list">
+                  <div class="timeline-item done"><span class="timeline-dot"><i class="bi bi-check2"></i></span><div><strong>Исследование потребностей</strong><small>завершено 5 сентября</small></div></div>
+                  <div class="timeline-item done"><span class="timeline-dot"><i class="bi bi-check2"></i></span><div><strong>Структура веб-гида</strong><small>завершено 9 сентября</small></div></div>
+                  <div class="timeline-item current"><span class="timeline-dot"></span><div><strong>Интерактивный прототип</strong><small>в работе · срок 18 сентября</small></div></div>
+                  <div class="timeline-item"><span class="timeline-dot"></span><div><strong>Пользовательское тестирование</strong><small>запланировано на 19–22 сентября</small></div></div>
+                </div>
+                <button class="btn btn-primary mt-4" data-go="tasks">Перейти к задачам</button>
+              </div>
+            </div>
+
+            <div class="col-xl-4">
+              <div class="surface-card">
+                <div class="section-kicker">Команда</div>
+                <h3>5 участников</h3>
+                <div class="people-list mt-3">
+                  <div><span class="avatar avatar-sm">АК</span><div><strong>Алексей Клементьев</strong><small>Координатор</small></div></div>
+                  <div><span class="avatar avatar-sm">МС</span><div><strong>Мария Смирнова</strong><small>UX/UI</small></div></div>
+                  <div><span class="avatar avatar-sm">ИД</span><div><strong>Илья Данилов</strong><small>Frontend</small></div></div>
+                  <div><span class="avatar avatar-sm">ЕВ</span><div><strong>Елена Волкова</strong><small>Контент</small></div></div>
+                  <div><span class="avatar avatar-sm">НР</span><div><strong>Никита Романов</strong><small>Исследование</small></div></div>
+                </div>
+              </div>
+
+              <div class="surface-card mt-4">
+                <div class="section-kicker">Обратная связь</div>
+                <h3>Последний комментарий</h3>
+                <div class="feedback-box mt-3">
+                  <div class="d-flex gap-2 align-items-center mb-3"><span class="avatar avatar-sm teacher-avatar">АА</span><div><strong>А. А. Преподаватель</strong><small class="d-block">сегодня, 10:20</small></div></div>
+                  <p>Хорошая структура. В прототипе добавьте сценарий первого входа и сделайте контрольные точки заметнее.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- TASKS -->
+        <section class="screen" data-screen="tasks">
+          <div class="page-head">
+            <div>
+              <div class="section-kicker">Рабочее пространство команды</div>
+              <h2>Этапы и задачи</h2>
+              <p>Проект «Цифровой гид первокурсника» · этап «Прототипирование».</p>
+            </div>
+            <button type="button" class="btn btn-primary" data-toast="Добавление задачи показано в демонстрационном режиме"><i class="bi bi-plus-lg me-2"></i>Добавить задачу</button>
+          </div>
+
+          <div class="kanban">
+            <div class="kanban-column">
+              <div class="kanban-head"><span>Запланировано</span><b>3</b></div>
+              <article class="task-card">
+                <div class="task-tag tag-design">UX</div><h4>Сценарий первого входа</h4><p>Продумать onboarding для первокурсника.</p>
+                <div class="task-foot"><span class="avatar avatar-xs">МС</span><span><i class="bi bi-calendar3"></i> 15.09</span></div>
+              </article>
+              <article class="task-card">
+                <div class="task-tag tag-content">Контент</div><h4>Раздел «Сервисы кампуса»</h4><p>Собрать ссылки и короткие инструкции.</p>
+                <div class="task-foot"><span class="avatar avatar-xs">ЕВ</span><span><i class="bi bi-calendar3"></i> 16.09</span></div>
+              </article>
+              <article class="task-card">
+                <div class="task-tag tag-dev">Dev</div><h4>Навигация по разделам</h4><p>Подготовить интерактивные переходы.</p>
+                <div class="task-foot"><span class="avatar avatar-xs">ИД</span><span><i class="bi bi-calendar3"></i> 17.09</span></div>
+              </article>
+            </div>
+
+            <div class="kanban-column">
+              <div class="kanban-head"><span>В работе</span><b>2</b></div>
+              <article class="task-card task-accent">
+                <div class="task-tag tag-design">UX</div><h4>Интерактивный прототип</h4><p>Связать основные экраны в пользовательский сценарий.</p>
+                <div class="task-foot"><span class="avatar avatar-xs">МС</span><span class="due-soon"><i class="bi bi-clock"></i> 18.09</span></div>
+              </article>
+              <article class="task-card">
+                <div class="task-tag tag-research">Research</div><h4>Проверка терминологии</h4><p>Сверить названия сервисов с сайтом учреждения.</p>
+                <div class="task-foot"><span class="avatar avatar-xs">НР</span><span><i class="bi bi-calendar3"></i> 16.09</span></div>
+              </article>
+            </div>
+
+            <div class="kanban-column">
+              <div class="kanban-head"><span>На проверке</span><b>1</b></div>
+              <article class="task-card">
+                <div class="task-tag tag-content">Контент</div><h4>Структура главной страницы</h4><p>Карточки ключевых сервисов и блок быстрых ссылок.</p>
+                <div class="task-foot"><span class="avatar avatar-xs">АК</span><span class="status-mini">отправлено</span></div>
+              </article>
+            </div>
+
+            <div class="kanban-column">
+              <div class="kanban-head"><span>Выполнено</span><b>2</b></div>
+              <article class="task-card task-done"><div class="task-tag tag-research">Research</div><h4>Интервью с первокурсниками</h4><p>5 интервью и сводка проблем.</p><div class="task-foot"><span class="avatar avatar-xs">НР</span><span><i class="bi bi-check2"></i> 05.09</span></div></article>
+              <article class="task-card task-done"><div class="task-tag tag-design">UX</div><h4>Карта разделов</h4><p>Определена базовая структура ресурса.</p><div class="task-foot"><span class="avatar avatar-xs">МС</span><span><i class="bi bi-check2"></i> 09.09</span></div></article>
+            </div>
+          </div>
+        </section>
+
+        <!-- CHECKPOINT -->
+        <section class="screen" data-screen="checkpoint">
+          <div class="page-head">
+            <div>
+              <div class="breadcrumbs"><a href="#project">Цифровой гид первокурсника</a><i class="bi bi-chevron-right"></i><span>Контрольная точка</span></div>
+              <h2>Интерактивный прототип</h2>
+              <p>Контрольная точка №2 · срок сдачи 18 сентября.</p>
+            </div>
+            <span class="status-pill status-warning">Требует сдачи</span>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-xl-8">
+              <div class="surface-card">
+                <div class="checkpoint-hero">
+                  <div class="checkpoint-icon"><i class="bi bi-bezier2"></i></div>
+                  <div><div class="section-kicker">Что нужно сделать</div><h3>Подготовить кликабельный прототип основных экранов</h3><p>Прототип должен демонстрировать стартовую страницу, поиск нужной информации и переход к карточке сервиса.</p></div>
+                </div>
+                <hr>
+                <h4 class="subheading">Критерии выполнения</h4>
+                <div class="criteria-list">
+                  <label><input type="checkbox" checked disabled><span>Не менее 5 связанных экранов</span></label>
+                  <label><input type="checkbox" checked disabled><span>Единая система навигации</span></label>
+                  <label><input type="checkbox" disabled><span>Сценарий первого входа</span></label>
+                  <label><input type="checkbox" disabled><span>Прототип протестирован минимум на 3 пользователях</span></label>
+                </div>
+                <h4 class="subheading mt-4">Материалы преподавателя</h4>
+                <div class="resource-row"><i class="bi bi-file-earmark-pdf"></i><div><strong>Критерии оценки прототипа.pdf</strong><small>PDF · 420 КБ</small></div><button type="button" class="btn btn-light border btn-sm" data-toast="Учебный файл показан в демонстрационном режиме">Открыть</button></div>
+              </div>
+
+              <div class="surface-card mt-4">
+                <div class="card-title-row"><div><div class="section-kicker">Результат команды</div><h3>Сдача контрольной точки</h3></div><span class="text-secondary small">Черновик</span></div>
+                <div class="submission-box mt-3">
+                  <div><i class="bi bi-link-45deg"></i><div><strong>Ссылка на прототип</strong><span>https://example.com/prototype</span></div></div>
+                  <div><i class="bi bi-file-earmark-image"></i><div><strong>preview.png</strong><span>1,8 МБ</span></div></div>
+                </div>
+                <label class="visually-hidden" for="submissionComment">Комментарий для преподавателя</label>
+                <textarea class="form-control mt-3" id="submissionComment" rows="3" placeholder="Комментарий для преподавателя">Подготовили основной сценарий и проверили навигацию внутри команды.</textarea>
+                <div class="d-flex justify-content-end gap-2 mt-3">
+                  <button type="button" class="btn btn-light border" data-toast="Черновик сохранён">Сохранить черновик</button>
+                  <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#submitModal">Отправить на проверку</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-xl-4">
+              <div class="surface-card">
+                <div class="section-kicker">Статус</div>
+                <h3>До дедлайна</h3>
+                <div class="deadline-number">8 <span>дней</span></div>
+                <div class="progress mt-3"><div class="progress-bar" style="width:60%"></div></div>
+                <p class="small text-secondary mt-2 mb-0">Контрольная точка открыта 10 сентября.</p>
+              </div>
+              <div class="surface-card mt-4">
+                <div class="section-kicker">Оценивание</div>
+                <h3>Максимум 20 баллов</h3>
+                <div class="score-list mt-3">
+                  <div><span>Полнота сценария</span><strong>6</strong></div>
+                  <div><span>Навигация и UX</span><strong>6</strong></div>
+                  <div><span>Визуальная целостность</span><strong>4</strong></div>
+                  <div><span>Тестирование</span><strong>4</strong></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- TEACHER -->
+        <section class="screen" data-screen="teacher">
+          <div class="page-head">
+            <div>
+              <div class="section-kicker">Экран преподавателя</div>
+              <h2>Панель проектной деятельности</h2>
+              <p>Группа ИТ-21 · 6 команд · текущий модуль «Проектная практика».</p>
+            </div>
+            <div class="btn-group">
+              <button type="button" class="btn btn-light border" data-toast="Экспорт показан в демонстрационном режиме"><i class="bi bi-download me-2"></i>Экспорт</button>
+              <button class="btn btn-primary" data-go="create"><i class="bi bi-plus-lg me-2"></i>Новый проект</button>
+            </div>
+          </div>
+
+          <div class="stat-row">
+            <div class="stat-card"><span>Команд</span><strong>6</strong><small>28 обучающихся</small></div>
+            <div class="stat-card"><span>Средний прогресс</span><strong>63%</strong><small>+8% за неделю</small></div>
+            <div class="stat-card stat-warning"><span>Требуют внимания</span><strong>2</strong><small>есть просрочки</small></div>
+            <div class="stat-card"><span>Работ на проверке</span><strong>5</strong><small>2 поступили сегодня</small></div>
+          </div>
+
+          <div class="row g-4 mt-1">
+            <div class="col-xl-8">
+              <div class="surface-card">
+                <div class="card-title-row"><div><div class="section-kicker">Команды</div><h3>Прогресс по проектам</h3></div><button type="button" class="btn btn-light border btn-sm" data-toast="На экране показаны четыре команды из шести">Все команды</button></div>
+                <div class="table-responsive mt-3">
+                  <table class="table align-middle teacher-table">
+                    <thead><tr><th>Команда / проект</th><th>Этап</th><th>Прогресс</th><th>Срок</th><th>Статус</th></tr></thead>
+                    <tbody>
+                      <tr><td><strong>Команда «Навигатор»</strong><small>Цифровой гид первокурсника</small></td><td>Прототип</td><td><div class="progress compact"><div class="progress-bar" style="width:72%"></div></div><small>72%</small></td><td>30.09</td><td><span class="status-pill status-active">По плану</span></td></tr>
+                      <tr><td><strong>Команда «Архив»</strong><small>Медиаархив истории колледжа</small></td><td>Контент</td><td><div class="progress compact"><div class="progress-bar" style="width:58%"></div></div><small>58%</small></td><td>10.10</td><td><span class="status-pill status-review">На проверке</span></td></tr>
+                      <tr><td><strong>Команда «EcoLab»</strong><small>Экологический мониторинг</small></td><td>Сбор данных</td><td><div class="progress compact"><div class="progress-bar" style="width:41%"></div></div><small>41%</small></td><td>21.10</td><td><span class="status-pill status-risk">Просрочка</span></td></tr>
+                      <tr><td><strong>Команда «Медиа»</strong><small>Подкаст о цифровой культуре</small></td><td>Монтаж</td><td><div class="progress compact"><div class="progress-bar" style="width:66%"></div></div><small>66%</small></td><td>05.10</td><td><span class="status-pill status-active">По плану</span></td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-xl-4">
+              <div class="surface-card">
+                <div class="section-kicker">Риски</div>
+                <h3>Требуют внимания</h3>
+                <div class="alert-item danger mt-3"><i class="bi bi-exclamation-triangle"></i><div><strong>EcoLab: отставание 2 дня</strong><span>Сбор полевых данных</span></div></div>
+                <div class="alert-item warning"><i class="bi bi-clock-history"></i><div><strong>Команда «Медиа»</strong><span>Нет подтверждения эксперта</span></div></div>
+                <button type="button" class="btn btn-light border w-100 mt-3" data-toast="Журнал рисков показан в демонстрационном режиме">Открыть журнал рисков</button>
+              </div>
+
+              <div class="surface-card mt-4">
+                <div class="section-kicker">Ближайшие проверки</div>
+                <div class="review-list mt-2">
+                  <div><span class="date-badge"><b>12</b>сен</span><div><strong>Структура сайта</strong><small>Команда «Навигатор»</small></div></div>
+                  <div><span class="date-badge"><b>13</b>сен</span><div><strong>Медиаматериалы</strong><small>Команда «Архив»</small></div></div>
+                  <div><span class="date-badge"><b>15</b>сен</span><div><strong>План эксперимента</strong><small>Команда EcoLab</small></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- CREATE -->
+        <section class="screen" data-screen="create">
+          <div class="page-head">
+            <div>
+              <div class="section-kicker">Экран преподавателя</div>
+              <h2>Создание учебного проекта</h2>
+              <p>Настройте основные параметры, участников и контрольные точки.</p>
+            </div>
+            <span class="soft-badge">Шаг 1 из 3</span>
+          </div>
+
+          <div class="create-layout">
+            <div class="surface-card">
+              <form id="createProjectForm">
+                <h3>Основная информация</h3>
+                <div class="row g-3 mt-1">
+                  <div class="col-12">
+                    <label class="form-label" for="newProjectName">Название проекта</label>
+                    <input class="form-control form-control-lg" id="newProjectName" name="projectName" value="Интерактивная карта образовательных возможностей" required>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label" for="newProjectDescription">Описание</label>
+                    <textarea class="form-control" id="newProjectDescription" name="description" rows="4" required>Создать интерактивный ресурс, который помогает обучающимся находить кружки, лаборатории, практики и другие возможности внутри образовательного учреждения.</textarea>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="newProjectGroup">Учебная группа</label>
+                    <select class="form-select" id="newProjectGroup" name="group"><option>ИТ-21</option><option>ИТ-22</option><option>КЭО-25</option></select>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="newProjectTeamFormat">Формат команд</label>
+                    <select class="form-select" id="newProjectTeamFormat" name="teamFormat"><option>Команды по 4–5 человек</option><option>Индивидуально</option><option>Команды по 2–3 человека</option></select>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="newProjectStart">Дата начала</label>
+                    <input type="date" class="form-control" id="newProjectStart" name="startDate" value="2026-09-14" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="newProjectEnd">Дата завершения</label>
+                    <input type="date" class="form-control" id="newProjectEnd" name="endDate" value="2026-10-30" required>
+                  </div>
+                </div>
+
+                <hr class="my-4">
+                <div class="card-title-row"><div><h3>Контрольные точки</h3><p class="text-secondary mb-0">Основные результаты проекта.</p></div><button type="button" class="btn btn-light border btn-sm" data-toast="Добавление контрольной точки показано в демонстрационном режиме"><i class="bi bi-plus-lg me-1"></i>Добавить</button></div>
+
+                <div class="milestone-editor mt-3">
+                  <div><span class="drag"><i class="bi bi-grip-vertical"></i></span><div><strong>1. Концепция проекта</strong><small>25.09.2026 · 10 баллов</small></div><button type="button" class="icon-btn" aria-label="Редактировать контрольную точку «Концепция проекта»" data-toast="Редактирование показано в демонстрационном режиме"><i class="bi bi-pencil"></i></button></div>
+                  <div><span class="drag"><i class="bi bi-grip-vertical"></i></span><div><strong>2. Интерактивный прототип</strong><small>09.10.2026 · 20 баллов</small></div><button type="button" class="icon-btn" aria-label="Редактировать контрольную точку «Интерактивный прототип»" data-toast="Редактирование показано в демонстрационном режиме"><i class="bi bi-pencil"></i></button></div>
+                  <div><span class="drag"><i class="bi bi-grip-vertical"></i></span><div><strong>3. Итоговая версия и защита</strong><small>30.10.2026 · 30 баллов</small></div><button type="button" class="icon-btn" aria-label="Редактировать контрольную точку «Итоговая версия и защита»" data-toast="Редактирование показано в демонстрационном режиме"><i class="bi bi-pencil"></i></button></div>
+                </div>
+
+                <div class="d-flex justify-content-between align-items-center mt-4">
+                  <button type="button" class="btn btn-light border" data-toast="Черновик проекта сохранён">Сохранить черновик</button>
+                  <button type="submit" class="btn btn-primary">Создать проект <i class="bi bi-arrow-right ms-2"></i></button>
+                </div>
+              </form>
+            </div>
+
+            <aside>
+              <div class="surface-card sticky-preview">
+                <div class="section-kicker">Предпросмотр</div>
+                <h3 id="projectPreviewTitle">Интерактивная карта образовательных возможностей</h3>
+                <p class="text-secondary" id="previewProjectMeta">ИТ-21 · 14.09 — 30.10</p>
+                <div class="preview-cover"><i class="bi bi-map"></i></div>
+                <div class="mini-info mt-3"><span id="previewTeamFormat"><i class="bi bi-people"></i> Команды по 4–5 человек</span><span><i class="bi bi-flag"></i> 3 контрольные точки</span></div>
+                <hr>
+                <small class="text-secondary">После создания проект появится у обучающихся группы ИТ-21.</small>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+  <button type="button" class="sidebar-backdrop" id="sidebarBackdrop" aria-label="Закрыть меню"></button>
+
+  <div class="modal fade" id="submitModal" tabindex="-1" aria-hidden="true" aria-labelledby="submitModalTitle">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 shadow">
+        <div class="modal-body p-4">
+          <div class="modal-success-icon"><i class="bi bi-send-check"></i></div>
+          <h3 class="mt-3" id="submitModalTitle">Отправить результат?</h3>
+          <p class="text-secondary">После отправки преподаватель получит уведомление, а статус контрольной точки изменится на «На проверке».</p>
+          <div class="d-flex gap-2 justify-content-end">
+            <button class="btn btn-light border" data-bs-dismiss="modal">Отмена</button>
+            <button class="btn btn-primary" id="confirmSubmit" data-bs-dismiss="modal">Отправить</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="appToast" class="toast border-0 shadow" role="status">
+      <div class="toast-body d-flex align-items-center gap-2">
+        <i class="bi bi-check-circle-fill text-success"></i>
+        <span id="toastText">Готово</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
