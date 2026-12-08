@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#141e34">
+  <meta name="description" content="Интерактивный прототип панели корпоративного обучения для ВСР 1.2.">
+  <title>Пульс обучения — панель координатора</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body class="bg-canvas font-sans text-ink antialiased">
+  <a href="#overview" class="sr-only z-20 rounded-lg bg-white p-3 text-brand focus:not-sr-only focus:fixed focus:top-3 focus:left-3">К содержанию</a>
+  <div class="min-h-screen lg:grid lg:grid-cols-[15.5rem_minmax(0,1fr)]">
+    <aside class="bg-sidebar text-white">
+      <div class="px-5 pt-5 pb-3 sm:px-8 lg:sticky lg:top-0 lg:flex lg:min-h-screen lg:flex-col lg:px-5 lg:py-8">
+        <a href="#overview" class="inline-flex items-center gap-3 rounded-xl focus-visible:outline-2 focus-visible:outline-offset-4">
+          <span class="grid size-10 place-items-center rounded-xl bg-blue-500 text-lg font-extrabold" aria-hidden="true">П</span>
+          <span class="text-sm leading-tight font-extrabold tracking-tight">Пульс обучения<span class="mt-0.5 block text-xs font-medium text-slate-300">Рабочее пространство</span></span>
+        </a>
+        <nav aria-label="Разделы панели" class="mt-5 flex flex-wrap gap-1 lg:mt-12 lg:flex-col">
+          <a href="#overview" class="rounded-lg px-3 py-2.5 text-sm font-semibold text-slate-200 hover:bg-white/10 focus-visible:outline-2 aria-[current=location]:bg-white/12 aria-[current=location]:text-white" aria-current="location">Обзор</a>
+          <a href="#modules" class="rounded-lg px-3 py-2.5 text-sm font-semibold text-slate-200 hover:bg-white/10 focus-visible:outline-2 aria-[current=location]:bg-white/12 aria-[current=location]:text-white">Учебные модули</a>
+          <a href="../#vsr" class="rounded-lg px-3 py-2.5 text-sm font-semibold text-slate-200 hover:bg-white/10 focus-visible:outline-2 lg:mt-4 lg:border-t lg:border-white/10 lg:pt-4">← К портфолио</a>
+        </nav>
+        <div class="mt-auto hidden border-t border-white/15 pt-5 lg:flex lg:items-center lg:gap-3">
+          <span class="grid size-9 place-items-center rounded-full bg-slate-700 text-xs font-bold" aria-hidden="true">КО</span>
+          <span class="text-sm font-bold">Координатор<span class="block text-xs font-medium text-slate-300">Учебный центр</span></span>
+        </div>
+      </div>
+    </aside>
+
+    <main id="overview" tabindex="-1" class="min-w-0">
+      <header class="border-b border-line bg-white">
+        <div class="mx-auto flex max-w-[91rem] items-center justify-between gap-3 px-4 py-3 sm:px-8">
+          <p class="text-sm font-semibold text-slate-600">Учебный центр <span class="mx-1 text-slate-400" aria-hidden="true">/</span> Обзор</p>
+          <span class="rounded-full bg-slate-100 px-2.5 py-1 text-center text-xs font-bold text-slate-600">Демо-данные</span>
+        </div>
+      </header>
+
+      <div class="mx-auto max-w-[91rem] space-y-6 px-4 pt-7 pb-12 sm:px-8 sm:pt-9">
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <p class="mb-2 text-xs font-extrabold tracking-[.12em] text-brand uppercase">Корпоративное обучение</p>
+            <h1 class="text-3xl font-extrabold tracking-[-.05em] sm:text-[2.6rem]">Прогресс обучения</h1>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600">Панель координатора · учебный цикл с 2 ноября по 13 декабря</p>
+          </div>
+          <a href="#modules" class="rounded-lg bg-brand px-4 py-2.5 text-sm font-bold text-white hover:bg-brand-dark focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">Посмотреть модули <span aria-hidden="true">↓</span></a>
+        </div>
+
+        <dl class="grid grid-cols-2 gap-3 sm:gap-4 xl:grid-cols-4" aria-label="Итоги учебного цикла">
+          <div class="rounded-2xl border border-line bg-white p-4 sm:p-5">
+            <dt class="text-xs font-bold text-slate-600 sm:text-sm">Модули</dt>
+            <dd id="metric-modules" class="mt-2 text-3xl font-extrabold tracking-tight">6</dd>
+            <dd class="mt-1 text-xs text-slate-600">В программе</dd>
+          </div>
+          <div class="rounded-2xl border border-line bg-white p-4 sm:p-5">
+            <dt class="text-xs font-bold text-slate-600 sm:text-sm">Назначения</dt>
+            <dd id="metric-assigned" class="mt-2 text-3xl font-extrabold tracking-tight">98</dd>
+            <dd class="mt-1 text-xs text-slate-600">По всем модулям</dd>
+          </div>
+          <div class="rounded-2xl border border-line bg-white p-4 sm:p-5">
+            <dt class="text-xs font-bold text-slate-600 sm:text-sm">Завершение</dt>
+            <dd id="metric-rate" class="mt-2 text-3xl font-extrabold tracking-tight text-brand">71%</dd>
+            <dd id="metric-completed" class="mt-1 text-xs text-slate-600">70 из 98 назначений</dd>
+          </div>
+          <div class="rounded-2xl border border-line bg-white p-4 sm:p-5">
+            <dt class="text-xs font-bold text-slate-600 sm:text-sm">Просрочено</dt>
+            <dd id="metric-overdue" class="mt-2 text-3xl font-extrabold tracking-tight text-amber-800">10</dd>
+            <dd class="mt-1 text-xs text-slate-600">Назначений со сроком</dd>
+          </div>
+        </dl>
+
+        <div class="grid gap-4 xl:grid-cols-[minmax(0,1.9fr)_minmax(0,1fr)]">
+          <figure class="rounded-2xl border border-line bg-white p-4 sm:p-6">
+            <figcaption>
+              <h2 class="text-lg font-extrabold tracking-tight">Динамика завершений</h2>
+              <p class="mt-1 text-xs leading-relaxed text-slate-600">Завершённые назначения по неделям · дата начала недели</p>
+            </figcaption>
+            <ol class="mt-4 grid grid-cols-6 items-end gap-2 border-b border-line pb-2 text-center sm:gap-5">
+              <li class="grid gap-1.5 text-xs font-bold"><span>9</span><span class="mx-auto h-14 w-full max-w-14 rounded-t-lg bg-blue-100" aria-hidden="true"></span><span class="font-medium text-slate-600">02.11</span></li>
+              <li class="grid gap-1.5 text-xs font-bold"><span>12</span><span class="mx-auto h-[4.5rem] w-full max-w-14 rounded-t-lg bg-blue-100" aria-hidden="true"></span><span class="font-medium text-slate-600">09.11</span></li>
+              <li class="grid gap-1.5 text-xs font-bold"><span>8</span><span class="mx-auto h-12 w-full max-w-14 rounded-t-lg bg-blue-100" aria-hidden="true"></span><span class="font-medium text-slate-600">16.11</span></li>
+              <li class="grid gap-1.5 text-xs font-bold"><span>18</span><span class="mx-auto h-28 w-full max-w-14 rounded-t-lg bg-brand" aria-hidden="true"></span><span class="font-medium text-slate-600">23.11</span></li>
+              <li class="grid gap-1.5 text-xs font-bold"><span>11</span><span class="mx-auto h-[4.125rem] w-full max-w-14 rounded-t-lg bg-blue-100" aria-hidden="true"></span><span class="font-medium text-slate-600">30.11</span></li>
+              <li class="grid gap-1.5 text-xs font-bold"><span>12</span><span class="mx-auto h-[4.5rem] w-full max-w-14 rounded-t-lg bg-blue-100" aria-hidden="true"></span><span class="font-medium text-slate-600">07.12</span></li>
+            </ol>
+          </figure>
+
+          <section class="flex flex-col rounded-2xl bg-[#e7edff] p-5 sm:p-6" aria-labelledby="attention-heading">
+            <p class="text-xs font-extrabold tracking-[.1em] text-brand uppercase">Контроль сроков</p>
+            <h2 id="attention-heading" class="mt-2 text-xl font-extrabold tracking-tight">Требуют внимания</h2>
+            <p class="mt-2 max-w-sm text-sm leading-relaxed text-slate-700">В этих модулях есть хотя бы одно просроченное назначение.</p>
+            <ul id="attention-list" class="my-4 grid gap-2 text-sm font-bold"></ul>
+            <button id="show-overdue" type="button" class="mt-auto w-fit rounded-lg bg-white px-3 py-2 text-sm font-bold text-brand hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-offset-2">Фильтр по просрочке <span aria-hidden="true">→</span></button>
+          </section>
+        </div>
+
+        <section id="modules" class="scroll-mt-4 rounded-2xl border border-line bg-white" aria-labelledby="modules-heading">
+          <div class="flex flex-wrap items-end justify-between gap-4 px-4 pt-5 pb-4 sm:px-6">
+            <div>
+              <h2 id="modules-heading" class="text-lg font-extrabold tracking-tight" tabindex="-1">Учебные модули</h2>
+              <p class="mt-1 text-xs leading-relaxed text-slate-600">Выберите модуль, чтобы посмотреть его показатели.</p>
+            </div>
+            <button id="export" type="button" class="rounded-lg border border-line px-3 py-2 text-sm font-bold text-brand hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-offset-2 disabled:cursor-not-allowed disabled:text-slate-500">Скачать CSV</button>
+          </div>
+          <div class="grid gap-3 px-4 pb-4 sm:flex sm:items-end sm:px-6">
+            <label for="query" class="grid gap-1 text-xs font-bold text-slate-700 sm:w-68">
+              Поиск по названию
+              <input id="query" type="search" placeholder="Например, данные" class="min-w-0 rounded-lg border border-line bg-canvas px-3 py-2 text-sm font-medium focus-visible:outline-2 focus-visible:outline-brand">
+            </label>
+            <label for="status" class="grid gap-1 text-xs font-bold text-slate-700">
+              Состояние
+              <select id="status" class="rounded-lg border border-line bg-canvas px-3 py-2 text-sm font-medium focus-visible:outline-2 focus-visible:outline-brand">
+                <option value="all">Все модули</option>
+                <option value="overdue">Есть просрочка</option>
+                <option value="on-track">В срок</option>
+              </select>
+            </label>
+          </div>
+          <div class="overflow-x-auto border-t border-line" tabindex="0" role="region" aria-label="Таблица учебных модулей">
+            <table class="w-full min-w-[37rem] text-left text-sm">
+              <thead class="bg-slate-50 text-xs font-bold text-slate-600">
+                <tr><th scope="col" class="py-3 pl-4 sm:pl-6">Модуль</th><th scope="col" class="px-3 py-3">Назначено</th><th scope="col" class="px-3 py-3">Завершено</th><th scope="col" class="px-3 py-3">Просрочено</th><th scope="col" class="px-3 py-3 pr-4 sm:pr-6">Состояние</th></tr>
+              </thead>
+              <tbody id="module-rows" class="divide-y divide-line"></tbody>
+            </table>
+          </div>
+          <p id="results-count" class="border-t border-line px-4 py-3 text-xs font-medium text-slate-600 sm:px-6" aria-live="polite"></p>
+          <noscript><p class="p-4 text-sm">Для поиска, просмотра модулей и выгрузки включите JavaScript.</p></noscript>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <dialog id="module-dialog" class="m-auto w-[calc(100%-2rem)] max-w-md rounded-2xl border border-line bg-white p-6 text-ink shadow-xl backdrop:bg-slate-950/55" aria-labelledby="dialog-title">
+    <form method="dialog" class="flex items-start justify-between gap-4">
+      <h2 id="dialog-title" class="text-xl font-extrabold tracking-tight"></h2>
+      <button type="submit" class="rounded-lg border border-line px-2.5 py-1.5 text-sm font-bold text-brand hover:bg-blue-50 focus-visible:outline-2" autofocus>Закрыть</button>
+    </form>
+    <p id="dialog-summary" class="mt-4 text-sm leading-relaxed text-slate-700"></p>
+    <p id="dialog-numbers" class="mt-3 rounded-lg bg-canvas p-3 text-sm font-bold"></p>
+  </dialog>
+</body>
+</html>

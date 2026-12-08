@@ -115,6 +115,8 @@ details>summary::-webkit-details-marker{display:none}
 .chapter-two{background:#eef1e9}
 .chapter-three{background:#f8f2ed}
 .chapter-four{background:#f2f0f5}
+.chapter-vsr{background:#edf1e8}
+.chapter-vsr .material-links{flex-wrap:wrap}
 .chapter-two .chapter-number{color:#a3b699}
 .chapter-three .chapter-number{color:#d3b7a7}
 .chapter-four .chapter-number{color:#b9b3cd}

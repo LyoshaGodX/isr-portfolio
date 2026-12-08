@@ -1,0 +1,19 @@
+@import "tailwindcss" source(none);
+@source "../../docs/vsr-1.2-tailwind";
+
+@font-face {
+  font-family: Manrope;
+  src: url("../assets/fonts/manrope.ttf") format("truetype");
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+@theme {
+  --font-sans: Manrope, system-ui, sans-serif;
+  --color-ink: #172642;
+  --color-canvas: #f3f5f9;
+  --color-line: #dce3ee;
+  --color-brand: #1c52d9;
+  --color-brand-dark: #1741ad;
+  --color-sidebar: #141e34;
+}
